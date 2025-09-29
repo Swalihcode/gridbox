@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 300px;
+            height: 300px;
+            
+            display: grid;
+            
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            gap: 10px;
+
+        }
+        #b1{
+            background-color:green ;
+            grid-row-start: 1;
+            grid-row-end: 4;
+
+
+        }
+        #b2{
+            background-color:green ;
+            grid-column-start: 2;
+            grid-column-end: 4;
+
+
+        }
+        #b3{
+            background-color: rgb(255, 0, 0);
+           
+            
+
+
+        }
+        #b4{
+            background-color: yellow;
+
+            
+
+        }
+        #b5{
+            background-color: rgb(255, 0, 0);
+          
+
+        }
+        #b6{
+            background-color: rgb(255, 0, 0);
+            grid-row-start: 2;
+            grid-column-end: 4;
+          
+
+        }
+        #b7{
+            background-color: yellow;
+            
+
+        }
+        #b8{
+            background-color: green;
+            grid-row-start: 2;
+            grid-row-end: 4;
+            grid-column: 4;
+
+        }
+    </style>
+</head>
+<body class="container">
+    <div id="b1"></div>
+    <div id="b2"></div>
+    <div id="b3"></div>
+    <div id="b4"></div>
+    <div id="b5"></div>
+    <div id="b6"></div>
+    <div id="b7"></div>
+    <div id="b8"></div>
+</body>
+</html>
